@@ -20,3 +20,5 @@
 `16.16.xx`
 
 `20.8.xx`
+
+<sup>NOTE: Try to install even-numbered version due to the special versioning rules from Angular.</sup>
