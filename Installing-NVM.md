@@ -13,3 +13,10 @@
 `nvm install "version"` - Install extra node version
 
 `nvm uninstall "version"` - Uninstall unwanted node version
+
+#### 4. Currently used version:
+`12.20.xx`
+
+`16.16.xx`
+
+`20.8.xx`
