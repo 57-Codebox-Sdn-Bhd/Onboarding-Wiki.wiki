@@ -9,6 +9,6 @@
 ***
 
 ### Templates
-* Angular with SCSS
-* Angular with SCSS & Tailwind
-* React Native
+* [Angular with SCSS](https://github.com/57-Codebox/Angular-SCSS)
+* [Angular with SCSS & Tailwind](https://github.com/57-Codebox/Angular-Tailwind)
+* [React Native Template](https://github.com/57-Codebox/React-Native-Template)
